@@ -1,0 +1,99 @@
+drug_id,drug_name,disease,category
+D001,Crocin,Fever,Pain/Inflammation
+D001,Crocin,Mild Pain,Pain/Inflammation
+D001,Crocin,Headache,General
+D002,Dolo 650,Fever,Pain/Inflammation
+D002,Dolo 650,Mild Pain,Pain/Inflammation
+D003,Ibuprofen,Pain,Pain/Inflammation
+D003,Ibuprofen,Fever,Pain/Inflammation
+D003,Ibuprofen,Inflammation,General
+D003,Ibuprofen,Dysmenorrhea,General
+D004,Meftal Spas,Menstrual Cramps,Pain/Inflammation
+D004,Meftal Spas,Pain,Pain/Inflammation
+D005,Naproxen,Pain,Pain/Inflammation
+D005,Naproxen,Arthritis,General
+D005,Naproxen,Menstrual Pain,Pain/Inflammation
+D006,Amlodipine,Hypertension,Cardiovascular
+D006,Amlodipine,Angina,General
+D007,Telmisartan,Hypertension,Cardiovascular
+D008,Losartan,Hypertension,Cardiovascular
+D008,Losartan,Diabetic Nephropathy,General
+D009,Metoprolol,Hypertension,Cardiovascular
+D009,Metoprolol,Arrhythmia,General
+D009,Metoprolol,Angina,General
+D010,Atenolol,Hypertension,Cardiovascular
+D010,Atenolol,Tachycardia,General
+D011,Lisinopril,Hypertension,Cardiovascular
+D011,Lisinopril,Heart Failure,General
+D012,Enalapril,Hypertension,Cardiovascular
+D012,Enalapril,Heart Failure,General
+D013,Hydrochlorothiazide,Hypertension,Cardiovascular
+D013,Hydrochlorothiazide,Edema,General
+D014,Metformin,Type 2 Diabetes,Metabolic
+D014,Metformin,Insulin Resistance,General
+D015,Glimepiride,Type 2 Diabetes,Metabolic
+D016,Gliclazide,Type 2 Diabetes,Metabolic
+D017,Dapagliflozin,Type 2 Diabetes,Metabolic
+D017,Dapagliflozin,Heart Failure,General
+D018,Empagliflozin,Type 2 Diabetes,Metabolic
+D018,Empagliflozin,Heart Failure,General
+D019,Sitagliptin,Type 2 Diabetes,Metabolic
+D020,Linagliptin,Type 2 Diabetes,Metabolic
+D021,Insulin Regular,Type 1 Diabetes,Metabolic
+D021,Insulin Regular,Type 2 Diabetes,Metabolic
+D022,Insulin Glargine,Type 1 Diabetes,Metabolic
+D022,Insulin Glargine,Type 2 Diabetes,Metabolic
+D023,Cetirizine,Allergic Rhinitis,General
+D023,Cetirizine,Urticaria,Allergy
+D024,Levocetirizine,Allergic Rhinitis,General
+D024,Levocetirizine,Chronic Urticaria,Allergy
+D025,Fexofenadine,Seasonal Allergies,General
+D026,Loratadine,Allergies,General
+D027,Desloratadine,Allergic Rhinitis,General
+D028,Montelukast,Allergic Rhinitis,General
+D028,Montelukast,Asthma,Respiratory
+D029,Dextromethorphan,Dry Cough,General
+D030,Ambroxol,Productive Cough,General
+D030,Ambroxol,Bronchitis,General
+D031,Bromhexine,Wet Cough,General
+D032,Phenylephrine,Nasal Congestion,General
+D033,Chlorpheniramine,Cold,General
+D033,Chlorpheniramine,Allergy,Allergy
+D034,Omeprazole,Acidity,Gastric
+D034,Omeprazole,GERD,Gastric
+D034,Omeprazole,Ulcers,Gastric
+D035,Pantoprazole,GERD,Gastric
+D035,Pantoprazole,Acidity,Gastric
+D036,Esomeprazole,GERD,Gastric
+D036,Esomeprazole,Peptic Ulcer,Gastric
+D037,Ranitidine,Acidity,Gastric
+D037,Ranitidine,Ulcers,Gastric
+D038,Amoxicillin,Bacterial Infections,Infection
+D039,Augmentin,Respiratory & Urinary Infections,Infection
+D040,Azithromycin,Respiratory Infection,Infection
+D040,Azithromycin,Typhoid,General
+D041,Ciprofloxacin,UTI,General
+D041,Ciprofloxacin,GI Infection,Infection
+D042,Levofloxacin,Respiratory & UTI infections,Infection
+D043,Doxycycline,Acne,General
+D043,Doxycycline,Malaria prophylaxis,General
+D044,Levothyroxine,Hypothyroidism,General
+D045,Salbutamol,Asthma,Respiratory
+D045,Salbutamol,COPD,Respiratory
+D046,Budesonide,Asthma,Respiratory
+D047,Formoterol,Asthma,Respiratory
+D047,Formoterol,COPD,Respiratory
+D048,Sertraline,Depression,General
+D048,Sertraline,Anxiety,General
+D049,Escitalopram,Depression,General
+D049,Escitalopram,GAD,General
+D050,Fluoxetine,Depression,General
+D050,Fluoxetine,OCD,General
+D051,Alprazolam,Anxiety,General
+D051,Alprazolam,Panic Disorder,General
+D052,Clonazepam,Anxiety,General
+D052,Clonazepam,Seizures,General
+D053,Atorvastatin,High Cholesterol,General
+D054,Rosuvastatin,Hyperlipidemia,General
+D055,Clopidogrel,Heart Attack Prevention,General
+D056,Nitroglycerin,Angina,General

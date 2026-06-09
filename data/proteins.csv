@@ -1,0 +1,42 @@
+target_id,target_symbol,protein_name
+T001,PTGS1,COX-1
+T002,PTGS2,COX-2
+T003,FAAH,Fatty Acid Amide Hydrolase
+T004,TRPA1,Transient Receptor Potential A1
+T010,CACNA1C,L-type Calcium Channel alpha-1C
+T011,AGTR1,Angiotensin II Receptor Type 1
+T012,ADRB1,Beta-1 Adrenergic Receptor
+T013,ACE,Angiotensin-Converting Enzyme
+T014,SLC12A3,Sodium-Chloride Symporter
+T020,AMPK,AMP-activated protein kinase
+T021,GPD1,Glycerol-3-phosphate dehydrogenase 1
+T022,SLC22A1,Organic cation transporter 1
+T023,ABCC8,Sulfonylurea Receptor 1
+T024,KCNJ11,Potassium inward rectifier 6.2
+T025,SLC5A2,Sodium-glucose cotransporter 2
+T026,DPP4,Dipeptidyl peptidase-4
+T027,INSR,Insulin Receptor
+T030,HRH1,Histamine H1 Receptor
+T031,CYSLTR1,Cysteinyl Leukotriene Receptor 1
+T032,SIGMAR1,Sigma-1 Receptor
+T033,NMDA,N-Methyl-D-Aspartate Receptor
+T034,SCN5A,Sodium Channel Protein Type 5
+T035,TNF,Tumor Necrosis Factor
+T036,MUC5AC,Mucin 5AC
+T037,ADRA1,Alpha-1 Adrenergic Receptor
+T038,ATP4A,H+/K+ ATPase
+T039,HRH2,Histamine H2 Receptor
+T040,PBPs,Penicillin-Binding Proteins
+T041,Beta-lactamase,Beta-lactamase enzyme
+T042,50S Ribosome,Bacterial 50S ribosomal subunit
+T043,DNA Gyrase,DNA Gyrase
+T044,Topoisomerase IV,Topoisomerase IV
+T045,30S Ribosome,Bacterial 30S ribosomal subunit
+T046,THRB,Thyroid Hormone Receptor Beta
+T047,ADRB2,Beta-2 Adrenergic Receptor
+T048,NR3C1,Glucocorticoid Receptor
+T049,SERT,Serotonin Transporter
+T050,GABA-A,Gamma-Aminobutyric Acid Receptor A
+T051,HMGCR,HMG-CoA Reductase
+T052,P2RY12,P2Y12 Platelet Receptor
+T053,sGC (soluble guanylate cyclase),Soluble Guanylate Cyclase

@@ -1,0 +1,70 @@
+drug_id,drug_name,organ,effect
+D001,Crocin,Liver,Elevated liver enzymes; rare hepatotoxicity
+D002,Dolo 650,Liver,Liver toxicity at high doses
+D003,Ibuprofen,Kidney,"Gastritis, kidney stress"
+D003,Ibuprofen,Stomach,"Gastritis, kidney stress"
+D004,Meftal Spas,Stomach,Gastric irritation
+D005,Naproxen,Kidney,"Gastric irritation, renal stress"
+D005,Naproxen,GI Tract,"Gastric irritation, renal stress"
+D006,Amlodipine,Heart,"Ankle swelling, dizziness, headache"
+D006,Amlodipine,Blood Vessels,"Ankle swelling, dizziness, headache"
+D007,Telmisartan,Kidney,"Low BP, dizziness"
+D007,Telmisartan,Heart,"Low BP, dizziness"
+D008,Losartan,Kidney,"Dizziness, hyperkalemia"
+D008,Losartan,Heart,"Dizziness, hyperkalemia"
+D009,Metoprolol,Heart,"Fatigue, slow heartbeat"
+D010,Atenolol,Heart,"Cold extremities, tiredness"
+D011,Lisinopril,Kidney,"Dry cough, high potassium"
+D012,Enalapril,Kidney,"Dry cough, low BP"
+D013,Hydrochlorothiazide,Kidney,"Low sodium, low potassium"
+D014,Metformin,Liver,"GI upset, lactic acidosis (rare)"
+D014,Metformin,GI Tract,"GI upset, lactic acidosis (rare)"
+D015,Glimepiride,Pancreas,"Hypoglycemia, weight gain"
+D016,Gliclazide,Pancreas,"Hypoglycemia, dizziness"
+D017,Dapagliflozin,Kidneys,"UTIs, dehydration"
+D018,Empagliflozin,Kidneys,"UTIs, increased urination"
+D019,Sitagliptin,Pancreas,"Sore throat, joint pain"
+D020,Linagliptin,Pancreas,"Joint pain, cough"
+D021,Insulin Regular,Liver,Hypoglycemia
+D021,Insulin Regular,Muscle,Hypoglycemia
+D021,Insulin Regular,Fat,Hypoglycemia
+D022,Insulin Glargine,Liver,Hypoglycemia
+D022,Insulin Glargine,Muscle,Hypoglycemia
+D023,Cetirizine,CNS (mild),Drowsiness
+D024,Levocetirizine,CNS,Mild sedation
+D025,Fexofenadine,Peripheral tissues,"Headache, nausea"
+D026,Loratadine,Peripheral tissues,"Dry mouth, headache"
+D027,Desloratadine,Peripheral tissues,Fatigue
+D028,Montelukast,Lungs,Sleep disturbances
+D029,Dextromethorphan,CNS,"Drowsiness, dizziness"
+D030,Ambroxol,Lungs,"Nausea, rash"
+D031,Bromhexine,Lungs,GI upset
+D032,Phenylephrine,Blood Vessels,"Increased BP, headache"
+D033,Chlorpheniramine,CNS,Strong drowsiness
+D034,Omeprazole,Stomach,"Headache, diarrhea"
+D035,Pantoprazole,Stomach,"Diarrhea, headache"
+D036,Esomeprazole,Stomach,"Gas, dry mouth"
+D037,Ranitidine,Stomach,"Headache, constipation"
+D038,Amoxicillin,GI Tract,"Diarrhea, rash"
+D039,Augmentin,GI Tract,"Diarrhea, liver enzyme elevation"
+D039,Augmentin,Liver,"Diarrhea, liver enzyme elevation"
+D040,Azithromycin,GI Tract,"Nausea, abdominal pain"
+D041,Ciprofloxacin,Tendons,"Tendon pain, dizziness"
+D041,Ciprofloxacin,CNS,"Tendon pain, dizziness"
+D042,Levofloxacin,Tendons,Tendon injury risk
+D043,Doxycycline,Teeth (staining),Photosensitivity
+D043,Doxycycline,GI,Photosensitivity
+D044,Levothyroxine,Metabolic tissues,"Palpitations, weight loss"
+D045,Salbutamol,Lungs,"Tremors, palpitations"
+D046,Budesonide,Lungs,Oral thrush
+D047,Formoterol,Lungs,Palpitations
+D048,Sertraline,CNS,"Nausea, insomnia"
+D049,Escitalopram,CNS,"Weight changes, nausea"
+D050,Fluoxetine,CNS,"Insomnia, nausea"
+D051,Alprazolam,CNS,"Drowsiness, dependence"
+D052,Clonazepam,CNS,"Sedation, dependence"
+D053,Atorvastatin,Liver,Muscle pain
+D054,Rosuvastatin,Liver,Muscle weakness
+D055,Clopidogrel,Blood,Bleeding
+D056,Nitroglycerin,Heart,"Headache, flushing"
+D056,Nitroglycerin,Blood Vessels,"Headache, flushing"
